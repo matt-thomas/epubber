@@ -1,0 +1,4 @@
+beautifulsoup4>=4.12
+ebooklib>=0.18
+lxml>=5.0
+requests>=2.31

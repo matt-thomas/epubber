@@ -1,0 +1,17 @@
+# Virtual environment
+.venv/
+
+# Runtime captures, Playwright MCP artifacts, and generated EPUBs
+.runs/
+.playwright-mcp/
+*.epub
+
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Logs & OS junk
+*.log
+.DS_Store
